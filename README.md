@@ -1,6 +1,6 @@
 # Grâce — Master 1 Mathématiques Appliquées et Statistiques, Université de Lille
 
-Je cherche un stage d'environ 4 mois (mi-avril/début mai → fin août 2027) en **statistique publique et études économiques** — économie, éducation, emploi, finances publiques, protection sociale, transition écologique — dans une administration, une organisation internationale, une banque centrale ou un cabinet d'études, dans les Hauts-de-France ou en Île-de-France.
+Je cherche un stage d'environ 4 mois (mi-avril/début mai → fin août 2027) en **statistique publique et études économiques** — économie, éducation, emploi, finances publiques, protection sociale — dans une administration, une organisation internationale, une banque centrale ou un cabinet d'études, dans les Hauts-de-France ou en Île-de-France.
 
 **Outils :**
 
