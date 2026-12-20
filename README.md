@@ -12,8 +12,8 @@ Je cherche un stage d'environ 4 mois (mi-avril/début mai → fin août 2027) en
 ![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=flat&logo=google&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white)
 
-| Projet | Question | Données | Outil |
-|---|---|---|---|
-| [TER — Dette des communes](01-ter-stata/) | Comment la dette des communes a évolué (2000-2024) et quels en sont les déterminants ? | DGFiP / OFGL, 33 717 communes, 2000-2024 | Stata |
-| [Pauvreté des départements](02-projet-insee-r/) | Quels facteurs expliquent les disparités du taux de pauvreté entre départements ? | Insee (ODD), 96 départements, 2021 | R |
-| [Mémoire ENEAM — Performance académique](03-memoire-eneam/) | Quels facteurs déterminent l'obtention de la licence en 3 ans ? | ENEAM, cohorte de 742 étudiants, 2021-2024 | R, Stata |
+| Projet | Année | Question | Données | Outil |
+|---|---|---|---|---|
+| [TER — Dette des communes](01-ter-stata/) | 2026 | Comment la dette des communes a évolué (2000-2024) et quels en sont les déterminants ? | DGFiP / OFGL, 33 717 communes, 2000-2024 | Stata |
+| [Pauvreté des départements](02-projet-insee-r/) | 2026 | Quels facteurs expliquent les disparités du taux de pauvreté entre départements ? | Insee (ODD), 96 départements, 2021 | R |
+| [Mémoire ENEAM — Performance académique](03-memoire-eneam/) | 2025 | Quels facteurs déterminent l'obtention de la licence en 3 ans ? | ENEAM, cohorte de 742 étudiants, 2021-2024 | R, Stata |
