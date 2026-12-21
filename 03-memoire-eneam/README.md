@@ -23,8 +23,18 @@ Quels facteurs déterminent l'obtention de la licence dans la durée réglementa
 
 ![Taux de réussite](resultats/taux-reussite-par-filiere.png)
 
+- L'ACM dégage deux profils : d'un côté, des étudiantes des filières GRH, GFC, PLAN, STAT et GTL, plutôt boursières, associées à la réussite ; de l'autre, des étudiants des filières IG et GBA, âgés de 19 à 21 ans et semi-boursiers, plus exposés à l'échec.
+
+![Projection des modalités sur le plan factoriel (ACM)](resultats/acm-plan-factoriel.png)
+
+*Projection des modalités sur le premier plan factoriel de l'ACM (axes 1 et 2 : 10,7 % et 9,1 % de l'inertie totale).*
+
 - Régression logistique (modèle globalement significatif, test LR p < 0,001 ; ajustement de Pearson p = 0,73) : toutes choses égales par ailleurs, les étudiants masculins ont une cote de réussite de 0,63 fois celle des étudiantes (p = 0,005), les non-boursiers de 0,46 fois celle des boursiers (p < 0,001), et les étudiants en Informatique de Gestion de 0,57 fois celle de la filière de référence GBA (p = 0,033). L'âge n'est pas significatif.
 - Pouvoir prédictif modéré : AUC = 0,653, taux de bonne classification de 62,9 %, ce qui suggère des facteurs non observés (motivation, qualité de l'encadrement, conditions d'étude).
+
+![Courbe ROC du modèle logistique](resultats/courbe-roc-auc.png)
+
+*Courbe ROC du modèle logistique : aire sous la courbe (AUC) = 0,653.*
 - Recommandations : revoir l'orientation et l'encadrement en Informatique de Gestion, réévaluer le statut de semi-boursier, dispositifs d'appui ciblés.
 
 ## Limites
